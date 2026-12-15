@@ -3,319 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apex Pipe Industries | Industrial & Plumbing Pipes</title>
+  <title>Apex Pipe Factory</title>
   <style>
-    :root {
-      --primary: #0f2942;
-      --accent: #e06d1b;
-      --bg: #f5f7fa;
-      --card: #ffffff;
-      --text: #1f2933;
-      --muted: #52606d;
-      --border: #d9e2ec;
-    }
-
-    * {
-      box-sizing: border-box;
+    body {
+      font-family: Arial, sans-serif;
       margin: 0;
       padding: 0;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      background-color: #f4f6f9;
+      color: #1f2933;
     }
 
     header {
-      background-color: var(--primary);
+      background-color: #0f2942;
       color: #ffffff;
-      padding: 18px 24px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .nav-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand {
-      font-size: 1.35rem;
-      font-weight: bold;
-      letter-spacing: 0.5px;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 0.95rem;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #0f2942 0%, #1d4e78 100%);
-      color: #ffffff;
-      padding: 64px 24px;
+      padding: 20px;
       text-align: center;
     }
 
-    .hero h1 {
-      font-size: 2.3rem;
-      margin-bottom: 14px;
-    }
-
-    .hero p {
-      max-width: 700px;
-      margin: 0 auto 24px;
-      color: #e6eef5;
-      font-size: 1.05rem;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: var(--accent);
-      color: #ffffff;
-      padding: 12px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .btn:hover {
-      background-color: #c75c10;
-    }
-
-    section {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 48px 24px;
-    }
-
-    .section-title {
-      font-size: 1.75rem;
-      color: var(--primary);
-      margin-bottom: 10px;
-    }
-
-    .section-subtitle {
-      color: var(--muted);
-      margin-bottom: 28px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
+    main {
+      max-width: 800px;
+      margin: 32px auto;
+      padding: 0 16px;
     }
 
     .card {
-      background-color: var(--card);
-      border: 1px solid var(--border);
+      background: #ffffff;
       border-radius: 8px;
-      padding: 22px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
-    .card h3 {
-      color: var(--primary);
-      margin-bottom: 8px;
-      font-size: 1.15rem;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .badge {
-      display: inline-block;
-      margin-top: 12px;
-      padding: 4px 10px;
-      background-color: #fff2e8;
-      color: var(--accent);
-      border-radius: 4px;
-      font-size: 0.8rem;
-      font-weight: bold;
-    }
-
-    .quote-box {
-      background-color: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 24px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-    }
-
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-family: inherit;
-      font-size: 0.95rem;
-    }
-
-    button {
-      background-color: var(--primary);
-      color: #ffffff;
-      border: none;
-      padding: 12px 20px;
-      border-radius: 6px;
-      font-size: 0.95rem;
-      font-weight: bold;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background-color: #091a2b;
-    }
-
-    #status-msg {
-      margin-top: 12px;
-      font-weight: bold;
-      color: #1b6ca8;
+    h2 {
+      margin-top: 0;
+      color: #0f2942;
     }
 
     footer {
-      background-color: var(--primary);
-      color: #dce6f0;
       text-align: center;
-      padding: 20px;
+      padding: 16px;
+      color: #52606d;
       font-size: 0.9rem;
-      margin-top: 24px;
     }
   </style>
 </head>
 <body>
-
   <header>
-    <div class="nav-container">
-      <div class="brand">APEX <span>PIPE</span> FACTORY</div>
-      <nav>
-        <a href="#products">Pipes</a>
-        <a href="#quality">Quality</a>
-        <a href="#quote">Get Quote</a>
-      </nav>
-    </div>
+    <h1>Apex Pipe Factory</h1>
+    <p>Industrial &amp; Plumbing Pipe Solutions</p>
   </header>
 
-  <section class="hero" style="max-width: none;">
-    <h1>Precision Engineered Industrial &amp; Plumbing Pipes</h1>
-    <p>
-      Manufacturing high-durability HDPE, uPVC, and steel pipes for water supply,
-      irrigation, construction, and heavy industrial fluid transport.
-    </p>
-    <a href="#quote" class="btn">Request Bulk Quote</a>
-  </section>
-
-  <section id="products">
-    <h2 class="section-title">Our Pipe Range</h2>
-    <p class="section-subtitle">Built for pressure resistance, leak-proof joints, and long service life.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>HDPE Pipes (PE-100)</h3>
-        <p>High-density polyethylene pipes ideal for municipal water lines, agricultural irrigation, and gas distribution.</p>
-        <span class="badge">20mm – 630mm</span>
-      </div>
-      <div class="card">
-        <h3>uPVC Pressure &amp; Drainage</h3>
-        <p>Corrosion-resistant rigid PVC pipes for residential plumbing, borewells, and commercial drainage systems.</p>
-        <span class="badge">Class B / C / D / S</span>
-      </div>
-      <div class="card">
-        <h3>ERW Steel &amp; Conduit Pipes</h3>
-        <p>Heavy-duty welded steel and electrical conduit pipes engineered for structural and industrial environments.</p>
-        <span class="badge">1/2" – 12" NB</span>
-      </div>
-      <div class="card">
-        <h3>Fittings &amp; Couplers</h3>
-        <p>Precision-molded elbows, tees, flanges, and electrofusion fittings for seamless pipeline assembly.</p>
-        <span class="badge">Leak-Tested</span>
-      </div>
+  <main>
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>We manufacture durable pipes for water supply, irrigation, and construction projects.</p>
     </div>
-  </section>
 
-  <section id="quality">
-    <h2 class="section-title">Manufacturing &amp; Quality Assurance</h2>
-    <p class="section-subtitle">Every batch undergoes dimensional, hydrostatic pressure, and raw-material testing.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Extrusion Line Monitoring</h3>
-        <p>Automated wall-thickness and outer-diameter control across continuous extrusion lines.</p>
-      </div>
-      <div class="card">
-        <h3>Hydrostatic Pressure Testing</h3>
-        <p>Tested to withstand rated working pressures without deformation or seepage.</p>
-      </div>
-      <div class="card">
-        <h3>Bulk Fleet Delivery</h3>
-        <p>Direct factory dispatch for contractors, real estate projects, and industrial sites.</p>
-      </div>
+    <div class="card">
+      <h2>Products</h2>
+      <ul>
+        <li>HDPE Pipes</li>
+        <li>uPVC Pipes</li>
+        <li>Steel &amp; Conduit Pipes</li>
+      </ul>
     </div>
-  </section>
-
-  <section id="quote">
-    <h2 class="section-title">Request a Factory Quote</h2>
-    <p class="section-subtitle">Share your required pipe type, size, and estimated quantity.</p>
-    <form class="quote-box" onsubmit="handleQuote(event)">
-      <div>
-        <label for="company">Company / Contractor Name</label>
-        <input id="company" type="text" placeholder="e.g. Metro Builders" required />
-      </div>
-      <div>
-        <label for="pipe-type">Pipe Category</label>
-        <select id="pipe-type">
-          <option value="HDPE (PE-100)">HDPE (PE-100)</option>
-          <option value="uPVC Pressure / Drainage">uPVC Pressure / Drainage</option>
-          <option value="ERW Steel / Conduit">ERW Steel / Conduit</option>
-          <option value="Fittings & Couplers">Fittings &amp; Couplers</option>
-        </select>
-      </div>
-      <div>
-        <label for="qty">Estimated Quantity (Meters / Pieces)</label>
-        <input id="qty" type="text" placeholder="e.g. 500 meters" required />
-      </div>
-      <div style="grid-column: 1 / -1;">
-        <label for="notes">Delivery Location &amp; Specifications</label>
-        <textarea id="notes" rows="3" placeholder="Mention diameter, pressure rating, or delivery city..."></textarea>
-      </div>
-      <div style="grid-column: 1 / -1;">
-        <button type="submit">Submit Inquiry</button>
-        <div id="status-msg"></div>
-      </div>
-    </form>
-  </section>
+  </main>
 
   <footer>
-    Apex Pipe Factory &bull; Industrial &amp; Plumbing Pipe Manufacturing
+    &copy; Apex Pipe Factory
   </footer>
-
-  <script>
-    function handleQuote(e) {
-      e.preventDefault();
-      const company = document.getElementById("company").value;
-      const pipeType = document.getElementById("pipe-type").value;
-      const qty = document.getElementById("qty").value;
-      document.getElementById("status-msg").textContent =
-        "Inquiry noted for " + company + " (" + pipeType + " — " + qty + ").";
-    }
-  </script>
 </body>
 </html>
