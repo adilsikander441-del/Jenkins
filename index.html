@@ -3,74 +3,256 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apex Pipe Factory</title>
+  <title>Apex Pipe Industries | Industrial & Plumbing Pipes</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    :root {
+      --primary: #0f2942;
+      --accent: #e06d1b;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+    }
+
+    * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      background-color: #f4f6f9;
-      color: #1f2933;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
     }
 
     header {
-      background-color: #0f2942;
+      background-color: var(--primary);
       color: #ffffff;
-      padding: 20px;
+      padding: 18px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f2942 0%, #1d4e78 100%);
+      color: #ffffff;
+      padding: 64px 24px;
       text-align: center;
     }
 
-    main {
-      max-width: 800px;
-      margin: 32px auto;
-      padding: 0 16px;
+    .hero h1 {
+      font-size: 2.3rem;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 24px;
+      color: #e6eef5;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background-color: #c75c10;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
     }
 
     .card {
-      background: #ffffff;
+      background-color: var(--card);
+      border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 16px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+      padding: 22px;
     }
 
-    h2 {
-      margin-top: 0;
-      color: #0f2942;
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 4px 10px;
+      background-color: #fff2e8;
+      color: var(--accent);
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    .quote-box {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    button {
+      background-color: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #091a2b;
+    }
+
+    #status-msg {
+      margin-top: 12px;
+      font-weight: bold;
+      color: #1b6ca8;
     }
 
     footer {
+      background-color: var(--primary);
+      color: #dce6f0;
       text-align: center;
-      padding: 16px;
-      color: #52606d;
+      padding: 20px;
       font-size: 0.9rem;
+      margin-top: 24px;
     }
   </style>
 </head>
 <body>
+
   <header>
-    <h1>Apex Pipe Factory</h1>
-    <p>Industrial &amp; Plumbing Pipe Solutions</p>
+    <div class="nav-container">
+      <div class="brand">APEX <span>PIPE</span> FACTORY</div>
+      <nav>
+        <a href="#products">Pipes</a>
+        <a href="#quality">Quality</a>
+        <a href="#quote">Get Quote</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <div class="card">
-      <h2>Welcome</h2>
-      <p>We manufacture durable pipes for water supply, irrigation, and construction projects.</p>
-    </div>
+  <section class="hero" style="max-width: none;">
+    <h1>Precision Engineered Industrial &amp; Plumbing Pipes</h1>
+    <p>
+      Manufacturing high-durability HDPE, uPVC, and steel pipes for water supply,
+      irrigation, construction, and heavy industrial fluid transport.
+    </p>
+    <a href="#quote" class="btn">Request Bulk Quote</a>
+  </section>
 
-    <div class="card">
-      <h2>Products</h2>
-      <ul>
-        <li>HDPE Pipes</li>
-        <li>uPVC Pipes</li>
-        <li>Steel &amp; Conduit Pipes</li>
-      </ul>
+  <section id="products">
+    <h2 class="section-title">Our Pipe Range</h2>
+    <p class="section-subtitle">Built for pressure resistance, leak-proof joints, and long service life.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>HDPE Pipes (PE-100)</h3>
+        <p>High-density polyethylene pipes ideal for municipal water lines, agricultural irrigation, and gas distribution.</p>
+        <span class="badge">20mm – 630mm</span>
+      </div>
+      <div class="card">
+        <h3>uPVC Pressure &amp; Drainage</h3>
+        <p>Corrosion-resistant rigid PVC pipes for residential plumbing, borewells, and commercial drainage systems.</p>
+        <span class="badge">Class B / C / D / S</span>
+      </div>
+      <div class="card">
+        <h3>ERW Steel &amp; Conduit Pipes</h3>
+        <p>Heavy-duty welded steel and electrical conduit pipes engineered for structural and industrial environments.</p>
+        <span class="badge">1/2" – 12" NB</span>
+      </div>
+      <div class="card">
+        <h3>Fittings &amp; Couplers</h3>
+        <p>Precision-molded elbows, tees, flanges, and electrofusion fittings for seamless pipeline assembly.</p>
+        <span class="badge">Leak-Tested</span>
+      </div>
     </div>
-  </main>
+  </section>
 
-  <footer>
-    &copy; Apex Pipe Factory
-  </footer>
-</body>
-</html>
+  <section id="quality">
+    <h2 class="section-title">Manufacturing &amp; Quality Assurance</h2>
+    <p class="section-subtitle">Every batch undergoes dimensional, hydrostatic pressure, and raw-material testing.</p>
+    <div class
