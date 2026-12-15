@@ -37,9 +37,9 @@ pipeline {
             steps {
                 sh """
                     ssh -o StrictHostKeyChecking=no -i ${SSH_KEY_PATH} ${SSH_USER}@${DOCKER_SERVER} '
-                        mkdir -p ~/app
+                        rm -rf ~/app && mkdir -p ~/app
                     '
-                    scp -o StrictHostKeyChecking=no -i ${SSH_KEY_PATH} -r . ${SSH_USER}@${DOCKER_SERVER}:~/app/
+                    scp -o StrictHostKeyChecking=no -i ${SSH_KEY_PATH} Dockerfile index.html ${SSH_USER}@${DOCKER_SERVER}:~/app/
                     ssh -o StrictHostKeyChecking=no -i ${SSH_KEY_PATH} ${SSH_USER}@${DOCKER_SERVER} '
                         cd ~/app &&
                         docker build -t ${APP_NAME}:latest . &&
